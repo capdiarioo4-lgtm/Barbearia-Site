@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barbearia de confiança com cortes e serviços de qualidade.">
+    <title>Barbearia XYZ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#agendamento">Agendamento</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Home -->
+    <section id="home">
+        <div class="banner">
+            <h1>Bem-vindo à Barbearia XYZ</h1>
+            <p>Cortes de cabelo e serviços de barba com qualidade e confiança</p>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos">
+        <h2>Nossos Serviços</h2>
+        <div class="service-list">
+            <div class="service-item">
+                <h3>Corte de Cabelo</h3>
+                <p>Modernos ou clássicos, temos o corte perfeito para você.</p>
+            </div>
+            <div class="service-item">
+                <h3>Barba</h3>
+                <p>Feita com precisão e estilo.</p>
+            </div>
+            <div class="service-item">
+                <h3>Pacote Completo</h3>
+                <p>Corte de cabelo + barba + hidratação.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Agendamento -->
+    <section id="agendamento">
+        <h2>Agende seu Horário</h2>
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="servico">Serviço:</label>
+            <select id="servico" name="servico" required>
+                <option value="corte">Corte de Cabelo</option>
+                <option value="barba">Barba</option>
+                <option value="completo">Pacote Completo</option>
+            </select>
+
+            <label for="data">Data:</label>
+            <input type="date" id="data" name="data" required>
+
+            <label for="hora">Hora:</label>
+            <input type="time" id="hora" name="hora" required>
+
+            <button type="submit">Agendar</button>
+        </form>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Endereço: Rua da Barbearia, 123 - Centro</p>
+        <p>Telefone: (11) 1234-5678</p>
+        <p>Email: contato@barbeariaxyz.com.br</p>
+        <div id="mapa">
+            <!-- Aqui pode ser um mapa de localização (usando Google Maps, por exemplo) -->
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Barbearia XYZ | Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
